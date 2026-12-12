@@ -3,7 +3,7 @@
 
 package:
   name: r-optimx
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 10b68ab371e3f29fd0c2f4c3b8569ce1f10a99a6bef84a7c4161431c631d1854
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
